@@ -1,0 +1,6 @@
+{
+  "name": "RydGO",
+  "description": "RydGO Android app for Bike-Taxi, Auto, and Cab rides powered by rydgoapp.edgeone.dev with GPS location support and offline recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
